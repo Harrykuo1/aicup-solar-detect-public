@@ -1,0 +1,25 @@
+{
+ "note": "Base build plus the clean-up of grey close-range infrared hotspots (strip pattern, or local heat with a supporting detector) and non-maximum suppression of visible-light normal panels.",
+ "base_config": "configs/v2/build_v2.0.72.json",
+ "eo_normal_nms": {
+  "iou_min": 0.50,
+  "cover_min": 0.85
+ },
+ "grey_close_v3": {
+  "v2_min": 3.0,
+  "v2_cap": 7.5,
+  "far_min": 50,
+  "p1": "data/pretrained/pvhsd_p1/pvhsd2025-yolov8n-p1.pt",
+  "p1_sha256": "6bd3318bd0c0e211b69fe0c52d6b9cbc298f1b7a2f615d2e00752107b8562e16",
+  "p1_min": 0.25,
+  "peak_min": 4.0,
+  "d_top2_min": 25.0,
+  "strip": {
+   "d_min": 35.0,
+   "step_min": 2.0,
+   "uni_min": 0.875,
+   "edge_tol": 2.0
+  },
+  "grey_hotspot_reason": "configs/reasons/ranked_bypass_max30.json"
+ }
+}

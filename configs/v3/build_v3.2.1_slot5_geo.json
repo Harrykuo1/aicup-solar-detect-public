@@ -1,0 +1,208 @@
+{
+ "note": "Final geometry: consensus of the four-flip predictions at up to 1280 px (infrared) and 3200 px (visible light), seam closing, merged-box splitting and crack vote.",
+ "v3_base_config": "configs/v3/build_v3.0.0.json",
+ "dense_eo_min": 40,
+ "routed_ir_tta4": {
+  "colour_primary_dir": "runs/v3_tta4/colfar_st960_y26m/IR_all",
+  "colour_member_dirs": [
+   "runs/v3_tta4/colfar_st1280_y11l/IR_all",
+   "runs/v3_tta4/colfar_st960_y26l/IR_all",
+   "runs/v3_tta4/colfar_st960_y11l/IR_all",
+   "runs/v3_tta4/smockl_ir1280/IR_all",
+   "runs/v3_tta4/colfar_st960_y11m/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y11l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26m_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y11m_1280/IR_all",
+   "runs/v3_tta4/colfar_st640_y26m/IR_all",
+   "runs/v3_tta4/colfar_st640_y11l/IR_all",
+   "runs/v3_tta4/colfar_st640_y11x/IR_all",
+   "runs/v3_tta4/smockl150/IR_all",
+   "runs/v3_tta4/smockl150_s1/IR_all",
+   "runs/v3_tta4/smockm150/IR_all",
+   "runs/v3_tta4/smock26m150/IR_all",
+   "runs/v3_tta4/smockx150/IR_all"
+  ],
+  "colour_corner_dirs": [
+   "runs/v3_tta4/colfar_st1280_y11l/IR_all",
+   "runs/v3_tta4/smockl_ir1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y11l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26m_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y11m_1280/IR_all"
+  ],
+  "colour_consensus": {
+   "drop_frac": 0.25,
+   "add_frac": 0.50
+  },
+  "colour_mode": "replace",
+  "colour_h_seam_bias": 0.0,
+  "colour_oblique_push": true,
+  "colour_bisect_overlaps": true,
+  "grey_primary_dir": "runs/v3_tta4/y11l150/IR_all",
+  "grey_member_dirs": [
+   "runs/v3_tta4/colfar_st1280_y11l/IR_all",
+   "runs/v3_tta4/smockl_ir1280/IR_all",
+   "runs/v3_tta4/y11m150/IR_all",
+   "runs/v3_tta4/y26m150/IR_all",
+   "runs/v3_tta4/y11x150/IR_all",
+   "runs/v3_tta4/smockl150/IR_all",
+   "runs/v3_tta4/smockl150_s1/IR_all",
+   "runs/v3_tta4/smockm150/IR_all",
+   "runs/v3_tta4/smock26m150/IR_all",
+   "runs/v3_tta4/smockx150/IR_all"
+  ],
+  "grey_close_4side": [0.25, 0.35, 0.20, 0.40],
+  "grey_consensus": {
+   "drop_frac": 0.23,
+   "add_frac": 0.49
+  },
+  "grey_close_mode": "replace",
+  "far_primary_dir": "runs/v3_tta4/colfar_st960_y26m/IR_all",
+  "far_extra_dirs": [
+   "runs/v3_tta4/colfar_st960_y26l/IR_all",
+   "runs/v3_tta4/colfar_st1280_y11l/IR_all",
+   "runs/v3_tta4/colfar_st960_y11l/IR_all",
+   "runs/v3_tta4/irfar1280/IR_all_far",
+   "runs/v3_tta4/colfar_st960_y11m/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y11l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26m_1280/IR_all",
+   "runs/v3_tta4/colfar_st640_y26m/IR_all",
+   "runs/v3_tta4/colfar_st640_y11l/IR_all",
+   "runs/v3_tta4/colfar_st640_y11x/IR_all"
+  ],
+  "far_corner_dirs": [
+   "runs/v3_tta4/colfar_st1280_y11l/IR_all",
+   "runs/v3_tta4/irfar1280/IR_all_far",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y11l_1280/IR_all",
+   "runs/20261204-150731_v4_y1_hires_s4/colfar_st960_y26m_1280/IR_all"
+  ],
+  "far_use_grey_members": false,
+  "far_consensus": {
+   "drop_frac": 0.20,
+   "add_frac": 0.45
+  },
+  "ir_colour_sides": {
+   "left": -0.31,
+   "right": 0.47,
+   "top": -0.26,
+   "bottom": 0.7
+  },
+  "apply_close_seams": true,
+  "use_tta4": true,
+  "shift_xy": [0.5, 0.5],
+  "transfer_min_iou": 0.5,
+  "far_mode": "replace"
+ },
+ "ir_nms": {
+  "iou_min": 0.50,
+  "cover_min": 0.75
+ },
+ "far_gap_recompute": {
+  "min_gap": 4.2,
+  "min_v2": 4.178,
+  "min_panels": 50,
+  "min_p99_excess": 5.0,
+  "min_area_frac": 0.50,
+  "reason_file": "configs/reasons/ranked_internal_surface_max30.json"
+ },
+ "grey_close_strip_v2": {
+  "d_min": 25.0,
+  "step_min": 2.0,
+  "uni_min": 1.0,
+  "edge_tol": 2.0,
+  "max_raw_rank": 2,
+  "min_p99_excess": 15.0,
+  "max_v2": 7.5,
+  "drop_cold_strip_max_v2": 7.5,
+  "drop_cold_strip_max_p99_excess": 0.0,
+  "reason_file": "configs/reasons/ranked_bypass_max30.json"
+ },
+ "grey_close_cluster_hedge": {
+  "min_cluster_imgs": 5,
+  "sim_thr": 0.78,
+  "linkage": "single",
+  "min_v2": 3.0,
+  "min_objs": 4,
+  "min_area_frac": 0.40,
+  "max_raw_rank": 2,
+  "min_p99_excess": 15.0,
+  "reason_file": "configs/reasons/ranked_bypass_max30.json"
+ },
+ "border_pentagons": {
+  "eo_close": true,
+  "ir_grey_close": true,
+  "min_area_gain": 1.015,
+  "max_area_ratio": 1.65,
+  "border_tol": 8.0,
+  "simplify_tol": 0.8,
+  "max_delta_ov": 0.03
+ },
+ "routed_eo_tta4": {
+  "close_primary_dir": "runs/v3_tta4/y11x150/EO_all_1280",
+  "close_member_dirs": [
+   "runs/v3_tta4/y11l150/EO_all_1280",
+   "runs/v3_tta4/y11m150/EO_all_1280",
+   "runs/v3_tta4/y26m150/EO_all_1280"
+  ],
+  "close_consensus": {
+   "drop_frac": 0.20,
+   "add_frac": 0.50
+  },
+  "dense_primary_dir": "runs/v3_tta4/y11x150/EO_all_2560_dense",
+  "dense_member_dirs": [
+   "runs/v3_tta4/coleo_st1280_y11l/EO_all_1920_dense",
+   "runs/v3_tta4/coleo_st1280_y11l/EO_all_2560_dense",
+   "runs/20261204-162114_v4_y1_hires_s3/coleo_st1280_y11l_3200/EO_all_3200_dense",
+   "runs/v3_tta4/coleo_st960_y26l/EO_all_1920_dense",
+   "runs/v3_tta4/coleo_st960_y26l/EO_all_2560_dense",
+   "runs/20261204-150731_v4_y1_hires_s4/coleo_st960_y26l_3200/EO_all_3200_dense",
+   "runs/20261204-161707_v4_y3_coleo_st960_y11x/tta4/EO_all_1920_dense",
+   "runs/20261204-161707_v4_y3_coleo_st960_y11x/tta4/EO_all_2560_dense",
+   "runs/20261204-161707_v4_y3_coleo_st960_y11x/tta4/EO_all_3200_dense",
+   "runs/v3_tta4/y11x150/EO_all_1920_dense",
+   "runs/v3_tta4/y11l150/EO_all_2560_dense",
+   "runs/v3_tta4/y11l150/EO_all_1920_dense",
+   "runs/v3_tta4/coleo_st960_y11l/EO_all_1920_dense",
+   "runs/v3_tta4/coleo_st960_y11l/EO_all_2560_dense",
+   "runs/v3_tta4/coleo_st960_y11m/EO_all_1920_dense",
+   "runs/v3_tta4/coleo_st960_y11m/EO_all_2560_dense"
+  ],
+  "dense_consensus": {
+   "drop_frac": 0.20,
+   "add_frac": 0.50
+  },
+  "eo_owner_drop": {
+   "ratio": 1.35,
+   "inside": 0.45,
+   "iou": 0.2,
+   "cover": 0.75
+  },
+  "eo_expand": 0.08,
+  "eo_expand_seam_safe": true,
+  "eo_expand_seam_tol": 1.2,
+  "eo_nms_modality": "EO",
+  "use_tta4": true,
+  "shift_xy": [0.5, 0.5],
+  "transfer_min_iou": 0.5,
+  "eo_mode": "replace"
+ },
+ "eo_dense_split_local_merged": {
+  "enabled": true,
+  "area_min": 1.65,
+  "global_area_min": 1.4,
+  "axis_min": 1.6,
+  "orth_tol": 0.25,
+  "sole": 0.3,
+  "knn": 6,
+  "max_k_split": 4,
+  "max_half_rgb_diff": 15.0
+ },
+ "eo_normal_nms": {
+  "iou_min": 0.5,
+  "cover_min": 0.85
+ },
+ "clip_bounds": true
+}

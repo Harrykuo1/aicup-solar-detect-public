@@ -1,0 +1,16 @@
+{
+ "note": "Splits merged boxes in dense visible-light images, on top of build_v3.2.0.json.",
+ "dense_eo_min": 40,
+ "eo_dense_split_local_merged": {
+  "enabled": true,
+  "area_min": 1.65,
+  "global_area_min": 1.40,
+  "axis_min": 1.60,
+  "orth_tol": 0.25,
+  "sole": 0.30,
+  "knn": 6,
+  "max_k_split": 4,
+  "max_half_rgb_diff": 15.0
+ },
+ "clip_bounds": true
+}

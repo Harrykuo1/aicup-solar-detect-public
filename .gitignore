@@ -1,0 +1,19 @@
+# Python / environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Competition data & large runtime outputs
+data/
+runs/
+artifacts/
+submissions/
+*.pt
+*.pth
+*.npz
+*.tar
+*.zip
+release/
+secrets.env

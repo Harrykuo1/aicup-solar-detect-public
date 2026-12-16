@@ -1,0 +1,25 @@
+{
+  "experiment": "YOLO26m-seg; EO 1280 px, 60 epochs, batch 4; IR 640 px, 60 epochs, batch 16; seed 0",
+  "model": "yolo26m-seg.pt",
+  "seed": 0,
+  "workers": 8,
+  "modalities": {
+    "EO": {
+      "imgsz": 1280,
+      "epochs": 60,
+      "batch": 4
+    },
+    "IR": {
+      "imgsz": 640,
+      "epochs": 60,
+      "batch": 16
+    }
+  },
+  "predict": {
+    "conf": 0.01,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "train_overrides": {},
+  "folds": "configs/folds/v2.json"
+}

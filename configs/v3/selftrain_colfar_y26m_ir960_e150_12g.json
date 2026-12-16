@@ -1,0 +1,45 @@
+{
+  "experiment": "YOLO26m-seg; EO 1280 px, 150 epochs, batch 2; IR 960 px, 150 epochs, batch 2; black-background replacement; false-colour augmentation; automatic pseudo-labels; seed 1",
+  "model": "yolo26m-seg.pt",
+  "seed": 1,
+  "workers": 8,
+  "modalities": {
+    "EO": {
+      "imgsz": 1280,
+      "epochs": 150,
+      "batch": 2
+    },
+    "IR": {
+      "imgsz": 960,
+      "epochs": 150,
+      "batch": 2
+    }
+  },
+  "predict": {
+    "conf": 0.01,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "train_overrides": {},
+  "folds": "configs/folds/v2.json",
+  "background_aug": {
+    "p": 0.5,
+    "kind": "smooth",
+    "seed": 1
+  },
+  "smock_aug": {
+    "p_palette": 0.5,
+    "p_seams": 0.5,
+    "seed": 1,
+    "random": true,
+    "fills": {
+      "dark": 0.6,
+      "bright": 0.2,
+      "plain": 0.2
+    },
+    "grow": false
+  },
+  "pseudo": {
+    "all": "configs/selftrain/pseudo_test_colfar_ir_v3.json"
+  }
+}

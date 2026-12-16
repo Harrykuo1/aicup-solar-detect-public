@@ -1,0 +1,4 @@
+{
+ "EO": {"normal_t": 0.5, "anomaly_t": 0.03, "mode": "contour"},
+ "IR": {"normal_t": 0.5, "anomaly_t": 0.03, "mode": "contour"}
+}

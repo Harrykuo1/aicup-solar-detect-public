@@ -1,0 +1,143 @@
+{
+ "note": "Base build: single-view outlines with the corner median, crack vote, black-border snapping and the rules that choose the infrared hotspot candidates.",
+ "predictions": {
+  "EO": "runs/20261126-155933_v2_panels/yolo_bg/predictions/EO_all.json",
+  "IR": "runs/20261025-184009_v2_panels/yolo_bg/predictions/IR_all.json"
+ },
+ "eo_crack_vote": {
+  "members": [
+   "runs/20261009-023233_e0001_yolo11m_seg/predictions/EO_all.json",
+   "runs/20261026-010205_v2_members/y11m_plain/predictions/EO_all.json",
+   "runs/20261026-062924_v2_crack_seeds/y11m_plain_s1/predictions/EO_all.json",
+   "runs/20261026-062924_v2_crack_seeds/y11m_plain_s2/predictions/EO_all.json"
+  ],
+  "min_votes": 2,
+  "min_iou": 0.5
+ },
+ "thresholds": "configs/thresholds/e0013_bgaug_as_e0001.json",
+ "keep_labels": [
+  "crack"
+ ],
+ "hot": {
+  "z": 7.5,
+  "colour_z": 4.178,
+  "top1_min": 4.178,
+  "spot_drop": {
+   "min": 3.0,
+   "keep_above": 7.5
+  },
+  "cell_add": {
+   "min": 4.0,
+   "v2_min": 3.0
+  },
+  "grey_keep_top": true,
+  "grey_close_max": 7.5,
+  "grey_close_cover": 7.5,
+  "grey_close_cover_min": 3.0,
+  "grey_close_strip": {
+   "d_min": 35.0,
+   "step_min": 2.0,
+   "uni_min": 0.875
+  },
+  "white_add": {
+   "model": "runs/20261015-052341_e0030_extreal/extreal_spot/hotcnn_all.pt",
+   "logit_min": 2.0,
+   "white_min": 0.02,
+   "black_max": 0.02
+  },
+  "head_drop": {
+   "model": "runs/20261028-153808_e0063_head/head.npz",
+   "nets": [
+    "runs/20261020-140000_e0038_rank/full_ref_s0/model.pt",
+    "runs/20261020-140000_e0038_rank/full_ref_s1/model.pt",
+    "runs/20261020-140000_e0038_rank/full_ref_s2/model.pt"
+   ],
+   "n": 300
+  },
+  "head_add": {
+   "model": "runs/20261030-110500_e0068_head/head.npz",
+   "nets": [
+    "runs/20261020-140000_e0038_rank/full_ref_s0/model.pt",
+    "runs/20261020-140000_e0038_rank/full_ref_s1/model.pt",
+    "runs/20261020-140000_e0038_rank/full_ref_s2/model.pt"
+   ],
+   "n": 150,
+   "black_max": 0.02
+  },
+  "far_gap": {
+   "min_gap": 5.0,
+   "min_panels": 50,
+   "drop_appended": true
+  },
+  "grey_close_max_final": true,
+  "consensus_drop": {
+   "add_model": "runs/20261030-110500_e0068_head/head.npz",
+   "drop_model": "runs/20261028-153808_e0063_head/head.npz",
+   "nets": [
+    "runs/20261020-140000_e0038_rank/full_ref_s0/model.pt",
+    "runs/20261020-140000_e0038_rank/full_ref_s1/model.pt",
+    "runs/20261020-140000_e0038_rank/full_ref_s2/model.pt"
+   ],
+   "p1": "data/pretrained/pvhsd_p1/pvhsd2025-yolov8n-p1.pt",
+   "p1_sha256": "6bd3318bd0c0e211b69fe0c52d6b9cbc298f1b7a2f615d2e00752107b8562e16",
+   "p1_min_conf": 0.25,
+   "peak_max": 3.0,
+   "p_max": 0.35987906067760134,
+   "black_max": 0.02
+  },
+  "grey_close_cover_top_only": true,
+  "grey_close_standout": {
+   "gate": 4.178,
+   "gap": 2.0
+  }
+ },
+ "snap": {
+  "labels": [
+   "solar_panel",
+   "crack",
+   "hotspot"
+  ],
+  "reach": 6.0,
+  "min_iou": 0.7
+ },
+ "fit_edges": true,
+ "dedupe_anomalies": true,
+ "eo_corner_median": "configs/v2/fusion_eo.json",
+ "eo_owner_drop": {
+  "ratio": 1.35,
+  "inside": 0.45,
+  "iou": 0.2,
+  "cover": 0.75
+ },
+ "ir_normal_nms": 0.3,
+ "ir_corner_median": "configs/v2/fusion_ir.json",
+ "ir_colour_close_seams": true,
+ "dedupe_anomalies_end": true,
+ "reasons": {
+  "ranked": "configs/reasons/ranked_internal_surface_max30.json",
+  "grey_hotspot": "configs/reasons/ranked_bypass_max30.json",
+  "same": true,
+  "far_like_colour": 50
+ },
+ "ir_colour_sides": {
+  "left": -0.31,
+  "right": 0.47,
+  "top": -0.26,
+  "bottom": 0.7
+ },
+ "exact_dedupe": true,
+ "page40_drop": {
+  "iou": 0.5
+ },
+ "eo_far": {
+  "predictions": "runs/20261127-100507_far_eo1920/predictions/EO_all_1920_e150.json",
+  "min_panels": 50
+ },
+ "ir_far": {
+  "predictions": "runs/20261126-212504_v2_panels/yolo_bg/predictions/IR_all.json",
+  "min_panels": 50,
+  "hot_from_primary": true
+ },
+ "eo_border": true,
+ "dedupe_anomalies_last": true
+}

@@ -1,0 +1,42 @@
+{
+  "experiment": "YOLO11x-seg; EO 1280 px, 150 epochs, batch 2; IR 640 px, 150 epochs, batch 4; black-background replacement; false-colour augmentation; seed 0",
+  "model": "yolo11x-seg.pt",
+  "seed": 0,
+  "workers": 8,
+  "modalities": {
+    "EO": {
+      "imgsz": 1280,
+      "epochs": 150,
+      "batch": 2
+    },
+    "IR": {
+      "imgsz": 640,
+      "epochs": 150,
+      "batch": 4
+    }
+  },
+  "predict": {
+    "conf": 0.01,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "train_overrides": {},
+  "folds": "configs/folds/v2.json",
+  "background_aug": {
+    "p": 0.5,
+    "kind": "smooth",
+    "seed": 0
+  },
+  "smock_aug": {
+    "p_palette": 0.5,
+    "p_seams": 0.5,
+    "seed": 0,
+    "random": true,
+    "fills": {
+      "dark": 0.6,
+      "bright": 0.2,
+      "plain": 0.2
+    },
+    "grow": false
+  }
+}

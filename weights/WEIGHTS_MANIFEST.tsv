@@ -1,0 +1,45 @@
+name	description	size_mb	sha256	relative_path
+EO_y11m_e150_bg	YOLO11m-seg (EO, bg-aug, 150ep, 1280px)	45.24	c03cf598ea796923d37215a4443c4915d7626dd0713c353f4d793d87128c7920	runs/20261126-155933_v2_panels/yolo_bg/train/EO_all/weights/best.pt
+IR_y11m_e60_bg	YOLO11m-seg (IR, bg-aug, 60ep, 640px)	45.15	e20850695673e351d84b7731bf5f8ea4479c60f48189e75971240404beebcb93	runs/20261025-184009_v2_panels/yolo_bg/train/IR_all/weights/best.pt
+EO_y11m_e60_s0	YOLO11m-seg (EO crack vote seed 0, 60ep, 1280px)	45.22	288a1d19b8faa8593dae678c1cdf1250fa32aa4eb23ba4e5f7928306065fc5b8	runs/20261009-023233_e0001_yolo11m_seg/train/EO_all/weights/best.pt
+EO_y11m_e60_s0b	YOLO11m-seg (EO crack vote plain, 60ep, 1280px)	45.22	665859e72181ab170f2ecff77d6c3d1ad984a27948cc852f6f0ea635d4f1f82a	runs/20261026-010205_v2_members/y11m_plain/train/EO_all/weights/best.pt
+EO_y11m_e60_s1	YOLO11m-seg (EO crack vote seed 1, 60ep, 1280px)	45.22	defcb457d0ec2fed858edc6b83b96869cbf398ec1287cc567e3991959ffaf2df	runs/20261026-062924_v2_crack_seeds/y11m_plain_s1/train/EO_all/weights/best.pt
+EO_y11m_e60_s2	YOLO11m-seg (EO crack vote seed 2, 60ep, 1280px)	45.22	fdafd9189f4159c7f78ac0616ad5c1983c26fd6e3444a9be9750c7c0b039a483	runs/20261026-062924_v2_crack_seeds/y11m_plain_s2/train/EO_all/weights/best.pt
+EO_y26m_e60	YOLO26m-seg (EO, 60ep, 1280px)	54.55	4f46716f83fec39d26512984a91f2016f4937b6fca605c6caf361f32fbacdc69	runs/20261026-010205_v2_members/y26m/train/EO_all/weights/best.pt
+IR_y11m_plain	YOLO11m-seg (IR plain, 60ep, 640px)	45.15	7ba3be3daacda55b2619f3b35dac5f56e97ab2e968e256e5245bbb75de88dc61	runs/20261026-010205_v2_members/y11m_plain/train/IR_all/weights/best.pt
+IR_y26m_e60	YOLO26m-seg (IR, 60ep, 640px)	54.47	82c0e925558ce83a293385d7cd76c16baa9f869bb04730fc71b5bb75247bd525	runs/20261026-010205_v2_members/y26m/train/IR_all/weights/best.pt
+IR_smock_b	YOLO11m-seg (IR false-colour aug, 60ep, 640px)	45.15	8030abf6ed61bc84f731a3c82cfad56c83a51b07ebe401897fe96a6ea30e970e	runs/20261026-010205_v2_members/smock_b/train/IR_all/weights/best.pt
+IR_far_st640	YOLO11m-seg (IR far self-train, 60ep, 640px)	45.15	c63185d4162874d93f5cfda8907017d5109ee163c7a49432ec9774c8bd7ebad9	runs/20261126-212504_v2_panels/yolo_bg/train/IR_all/weights/best.pt
+IR_far_st1280	YOLO11m-seg (IR far self-train, 60ep, 1280px)	45.28	55e697876d0d45f6c7a4e66e8add2c0f0b3790d1946704051f2eb40d045c189e	runs/20261129-100149_v2_panels/yolo_bg/train/IR_all/weights/best.pt
+IR_y11m_e150	YOLO11m-seg (IR, bg-aug, 150ep, 640px)	45.17	6c8208529745b51ba460a0b19ba090324ca60db6dfdbce28d584fbb81b4947b4	runs/20261202-124100_v3_y11m_ir150_all/yolo_bg/train/IR_all/weights/best.pt
+IR_y11l_e150	YOLO11l-seg (IR, bg-aug, 150ep, 640px)	55.85	48dbb41bab764aa2131da8688df8473df1cf836def22a9c0db6ae5bb67cf38a5	runs/20261202-095200_v3_y11l_ir150/yolo_bg/train/IR_all/weights/best.pt
+IR_y11x_e150	YOLO11x-seg (IR, bg-aug, 150ep, 640px)	124.78	56a486b242b99d925e915de4f3d4989762bbc589c8dd4b70bb002ce66624174b	runs/20261202-095202_v3_y11x_ir150/yolo_bg/train/IR_all/weights/best.pt
+IR_y26m_e150	YOLO26m-seg (IR, bg-aug, 150ep, 640px)	54.49	de00155cae4ec796a0b106ed3788e49607e489db7c9ad6d6d364af69d115cd0f	runs/20261202-111502_v3_y26m_ir150/yolo_bg/train/IR_all/weights/best.pt
+IR_smockm_e150	YOLO11m-seg (IR false-colour, 150ep, 640px)	45.17	9ab7ae2791b08e5b8a3bff9b70c2859fa256e3400b70d14588992e1998338289	runs/20261202-150000_v3_smockm_ir150_s1/yolo_bg/train/IR_all/weights/best.pt
+IR_smockl_e150	YOLO11l-seg (IR false-colour, 150ep, 640px)	55.85	8593d10ffe4114e909ce53a24af8c536b2e19c2b801bc88d136d7b39f927f6c9	runs/20261202-111500_v3_smockl_ir150/yolo_bg/train/IR_all/weights/best.pt
+IR_smockl_e150_s1	YOLO11l-seg (IR false-colour s1, 150ep, 640px)	55.85	db0bcc507c2d33ff2b6a81d45e94c0424d9339ffd3d442b9fc1b309a7f9918d8	runs/20261202-194000_v3_smockl_ir150_s1/yolo_bg/train/IR_all/weights/best.pt
+IR_smockl_ir1280	YOLO11l-seg (IR false-colour, 150ep, 1280px)	55.97	0d4fb6963a6fd1321b492ffd7e109fbd9fa3f3529a10c80211a4cae6106b115f	runs/20261202-141404_v3_smockl_ir1280/yolo_bg/train/IR_all/weights/best.pt
+IR_smock26m_e150	YOLO26m-seg (IR false-colour, 150ep, 640px)	54.49	d12ee76fee877128a84a5aa4c83806a4615e51fb7378a7d04fc76641cf358633	runs/20261202-141400_v3_smock26m_ir150/yolo_bg/train/IR_all/weights/best.pt
+IR_smockx_e150	YOLO11x-seg (IR false-colour, 150ep, 640px)	124.78	ebd17331bcba151d6da302e9f62808f6c921afdfc5622a0fafa2e1d940a561a4	runs/20261202-141402_v3_smockx_ir150/yolo_bg/train/IR_all/weights/best.pt
+EO_y11l_e150	YOLO11l-seg (EO, bg-aug, 150ep, 1280px)	55.92	63424da6b2ff300c24d0a99fb0bd1ec1d6352c192a5ebd478a234437811e4127	runs/20261202-095201_v3_y11l_eo150/yolo_bg/train/EO_all/weights/best.pt
+EO_y11x_e150	YOLO11x-seg (EO, bg-aug, 150ep, 1280px)	124.86	3d423bab057d8d2aa164d2bc9ab5da40892db3bf8e6c88a46d1488ecd537e861	runs/20261202-141403_v3_y11x_eo150/yolo_bg/train/EO_all/weights/best.pt
+EO_y26m_e150	YOLO26m-seg (EO, bg-aug, 150ep, 1280px)	54.56	0e5bffa86ff4d04d5389cfe3d058d2253e805d329c896b635f91794fa07aabcd	runs/20261202-141401_v3_y26m_eo150/yolo_bg/train/EO_all/weights/best.pt
+IR_colfar_st640_y11l	YOLO11l-seg (IR col+far self-train, 150ep, 640px)	55.85	0979df9c64c006226baa2a94bdfea19521c1fc800a6f2527401d660599d0a34e	runs/20261202-235401_v3_colfar_st640_y11l/yolo_bg/train/IR_all/weights/best.pt
+IR_colfar_st640_y26m	YOLO26m-seg (IR col+far self-train, 150ep, 640px)	54.49	c2b914528f42d9f58c4cd35c7736bbd63d529b75a33c64396cb801a5a8d89f1e	runs/20261202-235500_v3_colfar_st640_y26m/yolo_bg/train/IR_all/weights/best.pt
+IR_colfar_st640_y11x	YOLO11x-seg (IR col+far self-train, 150ep, 640px)	124.78	bcab2cd9ff555dcae6fe9b727d4fea2f5f30dd10e90bd56664474466f7e24eec	runs/20261203-023100_v3_colfar_st640_y11x/yolo_bg/train/IR_all/weights/best.pt
+IR_colfar_st960_y11m	YOLO11m-seg (IR col+far self-train, 150ep, 960px)	45.22	0df20754d5b3171568e3efa664956d2c2c6dbbb4030c40fb31727559974bec5a	runs/20261203-000100_v3_colfar_st960_y11m/yolo_bg/train/IR_all/weights/best.pt
+IR_colfar_st960_y11l	YOLO11l-seg (IR col+far self-train, 150ep, 960px)	55.90	f73135bf914cc8bbbb486764684d59bceb9d4c6affff2138c8bbd882f80fed4d	runs/20261203-124601_v3_colfar_st960_y11l/yolo_bg/train/IR_all/weights/best.pt
+IR_colfar_st960_y26m	YOLO26m-seg (IR col+far self-train, 150ep, 960px)	54.54	a250eb3a1e22fee5c72c400af4afc0a0dfb8ff7429df5569cef053b6bdfeabc8	runs/20261203-063500_v3_colfar_st960_y26m/yolo_bg/train/IR_all/weights/best.pt
+IR_colfar_st960_y26l	YOLO26l-seg (IR col+far self-train, 150ep, 960px)	63.50	dcba2486e82139d6e739dcc133c5fa4a1c09cd86f1682bde8c26e18ac152ec40	runs/20261203-205800_v3_colfar_st960_y26l/yolo_bg/train/IR_all/weights/best.pt
+IR_colfar_st1280_y11l	YOLO11l-seg (IR col+far self-train, 150ep, 1280px)	55.97	ab7c892577bcb2b128764995875d67f2be259c9d8a0d68226123cf5cc2072f53	runs/20261203-000101_v3_colfar_st1280_y11l/yolo_bg/train/IR_all/weights/best.pt
+EO_coleo_st960_y11m	YOLO11m-seg (EO dense self-train, 150ep, 960px)	45.19	ba2ea9c955d8cef4c9fbd9b1c03689e004e107937bf0496abeb7bd70ffd47ccf	runs/20261203-081002_v3_coleo_st960_y11m/yolo_bg/train/EO_all/weights/best.pt
+EO_coleo_st960_y11l	YOLO11l-seg (EO dense self-train, 150ep, 960px)	55.87	9b61eb7aea57d9b5e33809f2052c14fcf8040c5143654b769628386efce9d6a9	runs/20261203-124600_v3_coleo_st960_y11l/yolo_bg/train/EO_all/weights/best.pt
+EO_coleo_st960_y26l	YOLO26l-seg (EO dense self-train, 150ep, 960px)	63.47	7acf17590e6f7787d8cfad17fed677772410895dea5e7580b1bf6d33cd6f9519	runs/20261203-205801_v3_coleo_st960_y26l/yolo_bg/train/EO_all/weights/best.pt
+EO_coleo_st1280_y11l	YOLO11l-seg (EO dense self-train, 150ep, 1280px)	55.92	aadf173ac77661e28a1ad632d68bf1b32e6d8ee82c2fa35686df4325cc931a00	runs/20261203-081001_v3_coleo_st1280_y11l/yolo_bg/train/EO_all/weights/best.pt
+EO_coleo_st832_y11x	YOLO11x-seg (EO dense self-train, 100ep, 832px)	124.78	440378df72f1e1d897c6ef61b08ce99e6a148b38a2cc6f4d9cc319e075410839	runs/20261204-161707_v4_y3_coleo_st960_y11x/yolo_bg/train/EO_all/weights/best.pt
+PVHSD_yolov8n_p1	YOLOv8n-P1 (PV-HSD-2025 author pretrained)	6.74	6bd3318bd0c0e211b69fe0c52d6b9cbc298f1b7a2f615d2e00752107b8562e16	data/pretrained/pvhsd_p1/pvhsd2025-yolov8n-p1.pt
+HotCNN_extreal_spot	Wide HotCNN (PV-HSD + ThermoSolar, 6000 steps)	6.50	e2c90b395360ffb13d3274e826d539cf214d228b59ff7fb0327fc26aa945b3fb	runs/20261015-052341_e0030_extreal/extreal_spot/hotcnn_all.pt
+HotRank_ref_s0	HotRank CNN seed 0 (PV-HSD + ThermoSolar + KagglePVT)	6.49	928ed9eb547f5a3c5e1afe5631773ca837de48826ceada2ebf98a13c5fe87495	runs/20261020-140000_e0038_rank/full_ref_s0/model.pt
+HotRank_ref_s1	HotRank CNN seed 1 (PV-HSD + ThermoSolar + KagglePVT)	6.49	d83f5d2b92fe7637c00a3ea9393d86853552f91ae80d2913933aa483c76b010b	runs/20261020-140000_e0038_rank/full_ref_s1/model.pt
+HotRank_ref_s2	HotRank CNN seed 2 (PV-HSD + ThermoSolar + KagglePVT)	6.49	3aa54028de498ae135cdc0e88e8bd8a22cbcafb646c8c93709ffb2b0adb9f4f6	runs/20261020-140000_e0038_rank/full_ref_s2/model.pt
+ColDiff_ConvNeXtS	6-ch Same-Column Diff ConvNeXt-Small (TrainIR+Tunghai+PVHSD)	197.94	c8e8da24d31bbdd0103e594923f5231fa94bdfaa37cd0eb7842bc6da6a64043b	runs/20261202-001000_v3_models/col_diff_best.pt

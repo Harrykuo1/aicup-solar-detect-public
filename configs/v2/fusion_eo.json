@@ -1,0 +1,8 @@
+{
+ "note": "Visible-light corner median of the base build: the base model and two members. thresholds null = those of the base model.",
+ "stat": "median",
+ "models": {
+  "y11m_plain": {"predictions": "runs/20261026-010205_v2_members/y11m_plain/predictions/EO_all.json", "thresholds": null},
+  "y26m": {"predictions": "runs/20261026-010205_v2_members/y26m/predictions/EO_all.json", "thresholds": null}
+ }
+}

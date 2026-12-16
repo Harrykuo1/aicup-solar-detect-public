@@ -1,0 +1,9 @@
+{
+ "note": "Infrared corner median of the base build: the base model and three members. thresholds null = those of the base model.",
+ "stat": "median",
+ "models": {
+  "smock_b": {"predictions": "runs/20261026-010205_v2_members/smock_b/predictions/IR_all.json", "thresholds": "configs/thresholds/e0013_bgaug_as_e0001.json"},
+  "y26m": {"predictions": "runs/20261026-010205_v2_members/y26m/predictions/IR_all.json", "thresholds": null},
+  "y11m_plain": {"predictions": "runs/20261026-010205_v2_members/y11m_plain/predictions/IR_all.json", "thresholds": null}
+ }
+}

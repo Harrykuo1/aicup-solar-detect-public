@@ -1,0 +1,33 @@
+{
+  "experiment": "YOLO11m-seg; EO 1280 px, 60 epochs, batch 4; IR 1280 px, 60 epochs, batch 4; black-background replacement; automatic pseudo-labels; seed 0",
+  "model": "yolo11m-seg.pt",
+  "seed": 0,
+  "workers": 8,
+  "modalities": {
+    "EO": {
+      "imgsz": 1280,
+      "epochs": 60,
+      "batch": 4
+    },
+    "IR": {
+      "imgsz": 1280,
+      "epochs": 60,
+      "batch": 4
+    }
+  },
+  "predict": {
+    "conf": 0.01,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "train_overrides": {},
+  "folds": "configs/folds/v2.json",
+  "background_aug": {
+    "p": 0.5,
+    "kind": "smooth",
+    "seed": 0
+  },
+  "pseudo": {
+    "all": "configs/selftrain/pseudo_test_far_st640.json"
+  }
+}
